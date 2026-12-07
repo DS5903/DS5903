@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Dhruvil Shiroiya. I build interfaces that feel considered." width="100%">
+  <img src="assets/banner-light.svg" alt="I'm Dhruvil, a full-stack developer based in India &amp; Ireland, with a focus on things that hold up and a love of football" width="100%">
 </picture>
 
 <br>

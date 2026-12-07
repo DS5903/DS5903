@@ -12,4 +12,4 @@
 <br>
 
 <a href="https://dhruvilshiroiya.vercel.app"><img src="assets/link-portfolio.svg" alt="Portfolio" height="40"></a>&nbsp;
-<a href="https://linkedin.com/in/dhruvilshiroiya"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="40"></a>
+<a href="https://www.linkedin.com/in/dhruvil-shiroiya-57162a347"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="40"></a>

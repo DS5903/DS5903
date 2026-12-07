@@ -13,8 +13,5 @@
   <img src="assets/activity-light.svg" alt="Activity: 584 contributions in the last year" width="100%">
 </picture>
 
-<br>
-<br>
-
-<a href="https://dhruvilshiroiya.vercel.app"><img src="assets/link-portfolio.svg" alt="Portfolio" height="40"></a>&nbsp;
-<a href="https://www.linkedin.com/in/dhruvil-shiroiya-57162a347"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="40"></a>
+<a href="https://dhruvilshiroiya.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="Portfolio" width="49%"></picture></a>
+<a href="https://www.linkedin.com/in/dhruvil-shiroiya-57162a347"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" width="49%"></picture></a>

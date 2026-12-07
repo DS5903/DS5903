@@ -6,10 +6,12 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,redis,tailwind,python&theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,postgres,redis,tailwind,python&theme=light" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Redis, Tailwind CSS, Python" height="40">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cnodejs%2Cpostgres%2Credis%2Ctailwind%2Cpython&theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cnodejs%2Cpostgres%2Credis%2Ctailwind%2Cpython&theme=light" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Redis, Tailwind CSS, Python" height="40">
 </picture>
 
 <br>
+<br>
 
-[Portfolio ↗](https://dhruvilshiroiya.vercel.app) &nbsp;·&nbsp; [LinkedIn ↗](https://linkedin.com/in/dhruvilshiroiya)
+<a href="https://dhruvilshiroiya.vercel.app"><img src="assets/link-portfolio.svg" alt="Portfolio" height="40"></a>&nbsp;
+<a href="https://linkedin.com/in/dhruvilshiroiya"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="40"></a>

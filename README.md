@@ -8,6 +8,11 @@
   <img src="assets/stack-light.svg" alt="Dependencies: React, Next.js, TypeScript, Node.js, Express, PostgreSQL, Redis, Tailwind, Python, Git" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" alt="Activity: 584 contributions in the last year" width="100%">
+</picture>
+
 <br>
 <br>
 
